@@ -421,19 +421,22 @@ The <b>Customer Sentiment Analysis Dashboard</b> demonstrates how Python-based d
   </tbody>
 </table>
 
+
 <h2>👩‍💻 14. Author</h2>
 
 <p>
-  <b>👩‍💻 Snehal Dighe</b><br>
-  🎓 BCS Graduate | Aspiring Data Analyst
+  👩‍💻 <b>Snehal Dighe</b><br>
+  🎓 BCS Graduate | Currently Pursuing MCS<br>
+  📊 Aspiring Data Analyst
 </p>
 
 <p>
   🔗 <b>GitHub:</b>
-  <a href="https://github.com/snehaldighe2005" target="_blank">
+  <a href="https://github.com/snehaldighe2005">
     Visit My GitHub Profile
   </a>
 </p>
+
  
 
 <p align="center">
